@@ -252,6 +252,6 @@ Iaccarino, Antonio Giovanni and, Picozzi, Matteo. PyCEFeaX, Python Code for Eart
 ________________________________________
 ### Contact
 For questions, feedback, or collaboration:
-A.G. Iaccarino (antoniogiovanni.iaccarino@unina.it)
+A.G. Iaccarino (giovanni.iaccarino@ingv.it)
 M. Picozzi
 
